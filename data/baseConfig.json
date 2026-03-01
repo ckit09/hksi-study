@@ -1,0 +1,15 @@
+{
+  "appName": "HKSI Q&A Study Assistant",
+  "version": "1.0.0",
+  "papers": [
+    {
+      "id": "paper1",
+      "name": "Paper 1: Regulatory Framework",
+      "folder": "paper1",
+      "description": "LE Module 1: Regulatory Framework - Securities regulation, SFC, SEHK"
+    }
+  ],
+  "defaultPaper": "paper1",
+  "darkMode": false,
+  "language": "en"
+}

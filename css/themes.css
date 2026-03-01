@@ -1,0 +1,215 @@
+/* ========================================
+   THEME SUPPORT - Light and Dark Mode
+   ======================================== */
+
+/* Light Theme (default) */
+:root {
+    color-scheme: light dark;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+}
+
+/* Dark Theme */
+body.dark-mode {
+    color-scheme: dark;
+}
+
+/* Transition between themes */
+body,
+.app-header,
+.sidebar,
+.main-content,
+.chapter-content,
+.question-card,
+.option-label,
+.section-header,
+.explanation-box,
+.results-summary {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Ensure readability in both themes */
+.section-text,
+.option-text {
+    transition: color 0.3s ease;
+}
+
+/* Link colors for dark mode */
+body.dark-mode a {
+    color: #64b5f6;
+}
+
+body.dark-mode a:visited {
+    color: #ba68c8;
+}
+
+/* Scrollbar styling for dark mode */
+body.dark-mode::-webkit-scrollbar {
+    width: 8px;
+}
+
+body.dark-mode::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+body.dark-mode::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+
+body.dark-mode::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Light mode scrollbar */
+body::-webkit-scrollbar {
+    width: 8px;
+}
+
+body::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+body::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* Firefox scrollbar */
+* {
+    scrollbar-color: var(--border-color) var(--bg-color);
+    scrollbar-width: thin;
+}
+
+/* Code blocks */
+pre,
+code {
+    background-color: var(--bg-color);
+    padding: 0.25em 0.5em;
+    border-radius: 3px;
+    font-family: "Courier New", monospace;
+    font-size: 0.875em;
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+pre {
+    padding: 1rem;
+    overflow-x: auto;
+    margin: 0.5rem 0;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.9375rem;
+}
+
+table th,
+table td {
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    text-align: left;
+}
+
+table th {
+    background-color: var(--bg-color);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+table tr:nth-child(even) {
+    background-color: var(--bg-color);
+}
+
+body.dark-mode table tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* Blockquotes */
+blockquote {
+    margin: 1rem 0;
+    padding: 0 0 0 1rem;
+    border-left: 4px solid var(--secondary-color);
+    color: var(--text-secondary);
+    font-style: italic;
+}
+
+/* Horizontal rules */
+hr {
+    margin: 1.5rem 0;
+    border: none;
+    border-top: 1px solid var(--border-color);
+}
+
+/* Ensure contrast for form elements */
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: var(--secondary-color);
+}
+
+input[type="checkbox"]:focus,
+input[type="radio"]:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    .app-header,
+    .sidebar,
+    .menu-toggle,
+    .theme-toggle,
+    .mode-buttons,
+    .button-group {
+        display: none;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .chapter-content,
+    .question-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        page-break-inside: avoid;
+    }
+}
+
+/* High DPI / Retina display support */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .tree-toggle::before,
+    .section-toggle {
+        font-size: 0.875rem;
+    }
+}
+
+/* Support for system preferences */
+@media (prefers-color-scheme: dark) {
+    /* Auto dark mode if system preference is dark */
+    :root:not(.dark-mode-disabled) {
+        --bg-color: #1a1a1a;
+        --card-bg: #2d2d2d;
+        --border-color: #444;
+        --text-primary: #f0f0f0;
+        --text-secondary: #b0b0b0;
+        --shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+}

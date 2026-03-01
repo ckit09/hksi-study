@@ -1,0 +1,1658 @@
+{
+  "paper": "paper1",
+  "title": "Paper 1: Q&A Questions",
+  "questions": [
+    {
+      "id": "pdf-q1",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "1 Which ONE of the following statements concerning participantship of Hong Kong Futures",
+      "options": [
+        {
+          "text": "An HKFE trading participant must become a member of HKCC.",
+          "correct": false
+        },
+        {
+          "text": "Every HKCC participant is entitled to record, register and clear contracts entered into by",
+          "correct": false
+        },
+        {
+          "text": "Participants of HKFE who deal in futures contracts for their clients (Type 2 regulated",
+          "correct": false
+        },
+        {
+          "text": "The terms broker, trader and merchant trader are used to denote different categories of",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q2",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "2 As stated in the Code of Conduct for Persons Licensed by or Registered with the Securities and",
+      "options": [
+        {
+          "text": "An intermediary must have a written policy on employee dealings.",
+          "correct": false
+        },
+        {
+          "text": "Employees should identify all related accounts and report them to senior management.",
+          "correct": false
+        },
+        {
+          "text": "Employees must deal through their employing companies or their affiliates.",
+          "correct": false
+        },
+        {
+          "text": "Any employee transactions should be separately recorded and identified in an",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q3",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "3 In order to protect the interests of clients, an intermediary should establish appropriate",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q4",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "4 Part XV of the Securities and Futures Ordinance requires certain persons to disclose their",
+      "options": [
+        {
+          "text": "The protection of minority shareholders.",
+          "correct": false
+        },
+        {
+          "text": "The need for greater transparency in the market.",
+          "correct": false
+        },
+        {
+          "text": "The creation of a level playing field.",
+          "correct": false
+        },
+        {
+          "text": "The need to criminalise insider dealing.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q5",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "5 Under what circumstances may an individual investor who is treated as a professional investor",
+      "options": [
+        {
+          "text": "The investor may only do so at anytime within 14 working days after the consent to be",
+          "correct": false
+        },
+        {
+          "text": "The investor may require the intermediary to stop treating it as a PI at any time.",
+          "correct": false
+        },
+        {
+          "text": "In general, investors that meet the PI requirements may only cease to be treated as a PI if",
+          "correct": false
+        },
+        {
+          "text": "The investor may only do so where its investment portfolio falls below the specified",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q6",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "6 Which ONE of the following is NOT a form of market misconduct that can be dealt with by",
+      "options": [
+        {
+          "text": "Insider dealing.",
+          "correct": false
+        },
+        {
+          "text": "Stock market manipulation.",
+          "correct": false
+        },
+        {
+          "text": "Boiler room activities.",
+          "correct": false
+        },
+        {
+          "text": "Price rigging.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q7",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "7 Which of the following situations may be PROHIBITED by the provisions relating to",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q8",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "8 Which ONE of the following is a requirement in the Guideline on Anti-Money Laundering and",
+      "options": [
+        {
+          "text": "Records of transactions which a licensed corporation considers suspicious should be kept",
+          "correct": false
+        },
+        {
+          "text": "Licensed corporations should adopt a risk-based approach in performing customer due",
+          "correct": false
+        },
+        {
+          "text": "Licensed corporations need to be familiar with recognising a suspicious transaction but they",
+          "correct": false
+        },
+        {
+          "text": "A licensed corporation should immediately freeze the account of any client whom it",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q9",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "9 Good corporate governance of a listed issuer generally features which of the following?",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q10",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "10 Fumeco, a newly licensed fund manager (Type 9 regulated activity), is a small start-up fund",
+      "options": [
+        {
+          "text": "Fumeco must appoint a compliance officer as all licensed fund managers are obliged under",
+          "correct": false
+        },
+        {
+          "text": "As Fumeco is a small operation, the FMCC does not require it to have a compliance officer",
+          "correct": false
+        },
+        {
+          "text": "The Securities and Futures Commission normally allows newly licensed corporations such",
+          "correct": false
+        },
+        {
+          "text": "It is up to Fumeco to decide whether or not it wishes to appoint a compliance officer as",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q11",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "11 Secco is a licensed securities dealer (Type 1 regulated activity). A few of Secco’s foreign clients",
+      "options": [
+        {
+          "text": "Yes, allowing clients to use Sally’s address puts Secco in breach of the Personal Data",
+          "correct": false
+        },
+        {
+          "text": "Yes, Secco must make arrangements with the relevant clients to use another mailing address",
+          "correct": false
+        },
+        {
+          "text": "Yes, Secco should consider whether Sally could be involved in any malpractices including",
+          "correct": false
+        },
+        {
+          "text": "No, provided that the clients have voluntarily elected to use Sally’s home address and",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q12",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "12 Lance is offered a job as a manager of the equity sales department in a stockbroking company",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and IV only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q13",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "13 Which of the following persons may be registered as a clearing participant of The SEHK",
+      "options": [
+        {
+          "text": "Options Trading Exchange Participant of The Stock Exchange of Hong Kong Limited.",
+          "correct": false
+        },
+        {
+          "text": "Person licensed by or registered with the Securities and Futures Commission for Type 1",
+          "correct": false
+        },
+        {
+          "text": "Registered institution meeting the minimum net worth assets requirement and having",
+          "correct": false
+        },
+        {
+          "text": "Participant of Hong Kong Futures Exchange Limited.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q14",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "14 Are certified public accountants whose activities fit into the description of Type 4 (advising on",
+      "options": [
+        {
+          "text": "No, certified public accountants are exempted as they are regulated by the accounting",
+          "correct": false
+        },
+        {
+          "text": "No, provided that the activities are carried out wholly incidental to their profession.",
+          "correct": false
+        },
+        {
+          "text": "Yes, there are no special exemptions for certified public accountants conducting regulated",
+          "correct": false
+        },
+        {
+          "text": "Yes, as special exemptions for certified public accountants are only available for activities",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q15",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "15 Which of the following items are regulated by subsidiary legislation under the Securities and",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q16",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "16 In the context of the Securities and Futures Ordinance, which ONE of the following statements",
+      "options": [
+        {
+          "text": "The imprisonment and fines imposed under civil law are not as harsh as those under",
+          "correct": false
+        },
+        {
+          "text": "Civil law aims to provide a remedy to the person who suffered a loss as a result of the",
+          "correct": false
+        },
+        {
+          "text": "The standard of proof of claim for civil case is “beyond reasonable doubt”, where the",
+          "correct": false
+        },
+        {
+          "text": "Once a person has been convicted of a criminal offence, it will not be possible to pursue",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q17",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "17 An intermediary enters into a client agreement as required by the Code of Conduct for Persons",
+      "options": [
+        {
+          "text": "The intermediary has fully complied with the requirements of the Code of Conduct by",
+          "correct": false
+        },
+        {
+          "text": "To comply with the Code of Conduct, the intermediary is also required, among other things,",
+          "correct": false
+        },
+        {
+          "text": "To comply with the Code of Conduct, the intermediary is also required to obtain from the",
+          "correct": false
+        },
+        {
+          "text": "The Code of Conduct gives the intermediary the discretion to provide risk disclosure",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q18",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "18 Druco holds a Type 1 licence (dealing in securities) and regularly receives client assets in Hong",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q19",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "19 Which ONE of the following statements is CORRECT as regards whether a company may",
+      "options": [
+        {
+          "text": "A company may make loans to its directors but only to the managing director or non-",
+          "correct": false
+        },
+        {
+          "text": "A company may make loans to the directors of its holding company.",
+          "correct": false
+        },
+        {
+          "text": "Although a company cannot make loans to its directors, it can make loans to a company in",
+          "correct": false
+        },
+        {
+          "text": "A company may not make loans to any of its directors without the approval of its members.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q20",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "20 Fruco, a licensed securities dealer (Type 1 regulated activity), has just opened a discretionary",
+      "options": [
+        {
+          "text": "The discretionary authority has been given in writing and signed by Fruco and Mrs. Jun,",
+          "correct": false
+        },
+        {
+          "text": "The discretionary authority specifies that Grenco, another intermediary which will act as",
+          "correct": false
+        },
+        {
+          "text": "Fruco has designated Mrs. Jun’s account as a discretionary account even though the",
+          "correct": false
+        },
+        {
+          "text": "Mrs. Jun signed the discretionary authority in person at Fruco’s office but as Mrs. Jun had",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q21",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "21 Which of the following matters does Part IVA of the Securities and Futures Ordinance cover in",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q22",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "22 Under the Securities and Futures (Contract Notes, Statements of Account and Receipts) Rules,",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q23",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "23 In which ONE of the following circumstances is a contract note NOT required to be prepared",
+      "options": [
+        {
+          "text": "The intermediary has dealt in securities on behalf of the client.",
+          "correct": false
+        },
+        {
+          "text": "The intermediary has entered into futures contracts on behalf of the client.",
+          "correct": false
+        },
+        {
+          "text": "The intermediary has entered into leveraged foreign exchange contracts on behalf of the",
+          "correct": false
+        },
+        {
+          "text": "The intermediary has advised the client in respect of an initial public offering.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q24",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "24 Which of the following measures taken by Suegco, a licensed corporation, will be considered",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q25",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "25 Which ONE of the following statements regarding money laundering is INCORRECT?",
+      "options": [
+        {
+          "text": "A person commits an offence if he uses any property, that is known or believed to be any",
+          "correct": false
+        },
+        {
+          "text": "Money laundering is the process by which the use of donations received from charitable",
+          "correct": false
+        },
+        {
+          "text": "It is an offence if a person who knows that a disclosure has been made to the Joint Financial",
+          "correct": false
+        },
+        {
+          "text": "Where a person suspects that any property relates to drug trafficking, he must disclose that",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q26",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "26 Which ONE of the following activities is regulated by a financial services regulator?",
+      "options": [
+        {
+          "text": "Jack earns money from operating a property development business and asks Peter to act as",
+          "correct": false
+        },
+        {
+          "text": "Bigg & Co rents out its factory to Ahoyco, an electronics manufacturer.",
+          "correct": false
+        },
+        {
+          "text": "Mary undertakes the business of providing loans at interest, which helps Johan set up a",
+          "correct": false
+        },
+        {
+          "text": "Forumco invests money in setting up and operating Akleco’s plastics business.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q27",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "27 In the course of a formal investigation into suspected market manipulation, the investigator",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q28",
+      "topic": "sec2-1",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "28 When references are made to the Securities and Futures Commission (“SFC”) adopting",
+      "options": [
+        {
+          "text": "To protect Hong Kong’s financial markets by making informed judgements as to who",
+          "correct": false
+        },
+        {
+          "text": "To protect investors through the disclosure of information by relevant participants in the",
+          "correct": false
+        },
+        {
+          "text": "To protect the market through the disclosure of the quality of intermediaries participating",
+          "correct": false
+        },
+        {
+          "text": "To protect intermediaries in the market by ensuring that investors consider the merits of",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q29",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "question": "29 The Securities and Futures Commission may grant a temporary licence:",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q30",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "30 Which of the following statements concerning responsible officers of a licensed corporation are",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q31",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "31 OkCo is an open-ended fund company, but it has voluntarily decided to terminate the fund.",
+      "options": [
+        {
+          "text": "OkCo must instruct the investment manager to liquidate OkCo’s assets as soon as",
+          "correct": false
+        },
+        {
+          "text": "OkCo must first confirm to the Securities and Futures Commission (“SFC”) that it is solvent",
+          "correct": false
+        },
+        {
+          "text": "OkCo must appoint a special auditor approved by the SFC to carry out a termination audit.",
+          "correct": false
+        },
+        {
+          "text": "OkCo must first cancel its registration with the SFC before proceeding to clear all liabilities",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q32",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "32 Which of the following are core requirements for a person to be licensed as a representative of",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q33",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "33 Which of the following will cause Filco, an approved introducing agent, to be in breach of",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q34",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "34 The term “credit risk”, in the context of an intermediary reviewing the services it is prepared to",
+      "options": [
+        {
+          "text": "the risk that the intermediary may suffer losses due to adverse movements in the market",
+          "correct": false
+        },
+        {
+          "text": "the rating assigned to a client by the Hong Kong Monetary Authority.",
+          "correct": false
+        },
+        {
+          "text": "the risk of a client defaulting on his obligations to the intermediary or being unable to",
+          "correct": false
+        },
+        {
+          "text": "the risk of a client providing false information about his investment experience.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q35",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "35 Which of the following matters do applicable regulations require a licensed credit rating agency",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q36",
+      "topic": "sec2-1",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "36 Jackson has recently left Bigco, a large and well-established investment bank, to establish",
+      "options": [
+        {
+          "text": "The SFC normally gives newly licensed companies a grace period of up to 3 months during",
+          "correct": false
+        },
+        {
+          "text": "Jackson should ensure that Newco adopts the same internal controls and divisions of",
+          "correct": false
+        },
+        {
+          "text": "Newco must appoint a compliance adviser acceptable to the SFC for the first two years of",
+          "correct": false
+        },
+        {
+          "text": "The SFC does not expect to see complicated systems of segregation of functions in smaller",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q37",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "37 A person attempts to induce others to enter into futures contracts. That person is:",
+      "options": [
+        {
+          "text": "conducting the regulated activity of advising on futures contracts (Type 5 regulated activity)",
+          "correct": false
+        },
+        {
+          "text": "conducting the regulated activity of dealing in futures contracts (Type 2 regulated activity)",
+          "correct": false
+        },
+        {
+          "text": "not required to be regulated and licensed provided that such activity is conducted only",
+          "correct": false
+        },
+        {
+          "text": "committing the offence of market misconduct under the Securities and Futures Ordinance.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q38",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "38 Stockco has noticed that some interest has accumulated on the client money account belonging",
+      "options": [
+        {
+          "text": "Stockco should pay the interest to Sally unless otherwise agreed with Sally in writing.",
+          "correct": false
+        },
+        {
+          "text": "Stockco is entitled to retain the interest unless Sally previously instructed Stockco to deposit",
+          "correct": false
+        },
+        {
+          "text": "Stockco is entitled to retain the interest whether or not Sally previously instructed Stockco",
+          "correct": false
+        },
+        {
+          "text": "Stockco is required to pay the interest into the Investor Compensation Fund.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q39",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "39 Henry is a client of Finco, a licensed securities margin financier (Type 8 regulated activity).",
+      "options": [
+        {
+          "text": "Yes, provided that the total amount of loan outstanding in Henry's account does not exceed",
+          "correct": false
+        },
+        {
+          "text": "Yes, provided that Henry executes a further pledge of collateral with Finco.",
+          "correct": false
+        },
+        {
+          "text": "No, as Finco is prohibited from extending finance for this purpose.",
+          "correct": false
+        },
+        {
+          "text": "No, unless Henry is a professional investor.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q40",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "40 Which ONE of the following statements is CORRECT as regards the money settlement of",
+      "options": [
+        {
+          "text": "HKSCC will issue to the participant demand and credit notes in respect of each executed",
+          "correct": false
+        },
+        {
+          "text": "HKSCC will debit the participant’s bank account in respect of all ‘buy’ transactions on the",
+          "correct": false
+        },
+        {
+          "text": "HKSCC will issue to the participant’s bank a series of debit and credit instructions in order",
+          "correct": false
+        },
+        {
+          "text": "The money positions for the transactions will be set off against each other, and the net sum",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q41",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "41 Which ONE of the following statements CORRECTLY describes the minimum commission",
+      "options": [
+        {
+          "text": "The Securities and Futures Commission revises the minimum commission rate on a yearly",
+          "correct": false
+        },
+        {
+          "text": "The SEHK revises the minimum commission rate on a quarterly basis.",
+          "correct": false
+        },
+        {
+          "text": "There is no requirement for minimum commission rate.",
+          "correct": false
+        },
+        {
+          "text": "The minimum commission rate is 0.5%.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q42",
+      "topic": "sec2-1",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "42 How does the Securities and Futures Commission (“SFC”) exercise its regulatory mandate to",
+      "options": [
+        {
+          "text": "The SFC requires that the management company obtains from the SFC a licence to engage",
+          "correct": false
+        },
+        {
+          "text": "The SFC requires that the management company is based in a jurisdiction with an",
+          "correct": false
+        },
+        {
+          "text": "The SFC requires that the management company is based in a jurisdiction that is part of the",
+          "correct": false
+        },
+        {
+          "text": "The SFC requires that the management company undertakes to comply with the Code of",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q43",
+      "topic": "sec3-2",
+      "chapter": "ch3",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "43 Which ONE of the following facts about a listing applicant applying for listing on The Stock",
+      "options": [
+        {
+          "text": "Its revenue for the most recent financial year is HKD 876 million.",
+          "correct": false
+        },
+        {
+          "text": "Its market capitalisation at the time of listing is HKD 8.9 billion.",
+          "correct": false
+        },
+        {
+          "text": "It is not a biotech company.",
+          "correct": false
+        },
+        {
+          "text": "It is a company involved in developing and applying financial technology in the wholesale",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q44",
+      "topic": "sec3-2",
+      "chapter": "ch3",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "44 Which ONE of the following transactions entered into by a company listed on The Stock",
+      "options": [
+        {
+          "text": "A transaction not in the ordinary course of business.",
+          "correct": false
+        },
+        {
+          "text": "Any continuing transaction with a connected person.",
+          "correct": false
+        },
+        {
+          "text": "Any acquisition of property from another company listed on the SEHK.",
+          "correct": false
+        },
+        {
+          "text": "A very substantial disposal of its core assets.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q45",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "45 The possible sanctions that the court may impose on a person who is convicted of insider dealing",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q46",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "46 Where a private company incorporated in Hong Kong under the Companies Ordinance (“CO”)",
+      "options": [
+        {
+          "text": "There is no restriction on this under the CO.",
+          "correct": false
+        },
+        {
+          "text": "The CO requires not less than half of the board be comprised of individual persons.",
+          "correct": false
+        },
+        {
+          "text": "The CO requires at least one director to be an individual person.",
+          "correct": false
+        },
+        {
+          "text": "The CO has removed the ability of companies incorporated in Hong Kong to appoint other",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q47",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "47 According to the objectives underlying the Securities and Futures Ordinance (“SFO”), the SFO",
+      "options": [
+        {
+          "text": "The regulator should have sufficient powers and discretion.",
+          "correct": false
+        },
+        {
+          "text": "The operations of the regulator should be transparent.",
+          "correct": false
+        },
+        {
+          "text": "The decisions of the regulator should not be subject to challenge or review.",
+          "correct": false
+        },
+        {
+          "text": "The regulator should be accountable to the stakeholders through a system of checks and",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q48",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "48 Which ONE of the following CORRECTLY describes the computation of margin by Hong",
+      "options": [
+        {
+          "text": "HKSCC may only compute margin at the end of each trading day.",
+          "correct": false
+        },
+        {
+          "text": "HKSCC’s computation of margin always excludes unsettled market contracts that are due",
+          "correct": false
+        },
+        {
+          "text": "HKSCC may compute margin at any time on all unsettled market contracts.",
+          "correct": false
+        },
+        {
+          "text": "HKSCC has delegated the computation of margin to each Clearing Agency Participant who",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q49",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "49 Which ONE of the following is NOT a power given to the Securities and Futures Commission",
+      "options": [
+        {
+          "text": "The power to wind up a listed company, by giving notice to the company, its shareholders",
+          "correct": false
+        },
+        {
+          "text": "The power to prohibit a licensed corporation, by giving notice to the licensed corporation,",
+          "correct": false
+        },
+        {
+          "text": "The power to apply to the Court of First Instance for various orders where the minority",
+          "correct": false
+        },
+        {
+          "text": "The power to prohibit a licensed corporation, by giving notice to the licensed corporation,",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q50",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "50 The standing authority of a client given to an intermediary for it to deal with his assets is about",
+      "options": [
+        {
+          "text": "The intermediary gives one month’s prior written notice to the client that the standing",
+          "correct": false
+        },
+        {
+          "text": "Upon expiry, the intermediary renews the standing authority for one month and notifies the",
+          "correct": false
+        },
+        {
+          "text": "The intermediary refuses to act on the client’s verbal request to extend the standing",
+          "correct": false
+        },
+        {
+          "text": "The intermediary allows the standing authority to expire.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q52",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "52 Does a licensed corporate finance adviser (Type 6 regulated activity) need to be concerned about",
+      "options": [
+        {
+          "text": "No, provided that the adviser has an executed client mandate which waives the adviser's",
+          "correct": false
+        },
+        {
+          "text": "No, as only advice is being provided, it is up to the client to decide.",
+          "correct": false
+        },
+        {
+          "text": "Yes, the adviser should take all reasonable steps to avoid conflicts of interest.",
+          "correct": false
+        },
+        {
+          "text": "Yes, where conflicts of interest exist, the adviser must not disclose them.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q53",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "53 Which ONE of the following statements CORRECTLY reflects the requirements of the",
+      "options": [
+        {
+          "text": "The CFA Code prohibits Corporate Finance Advisers (“CFAs”) from receiving any gifts",
+          "correct": false
+        },
+        {
+          "text": "The CFA Code prohibits CFAs from offering any inducements in connection with client",
+          "correct": false
+        },
+        {
+          "text": "The CFA Code requires CFAs to have written policies on gifts.",
+          "correct": false
+        },
+        {
+          "text": "The CFA Code does not make any recommendations concerning gifts but states that CFAs",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q54",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "54 Which ONE of the following statements concerning the internal audit function of an",
+      "options": [
+        {
+          "text": "A key objective is to evaluate the effectiveness of the intermediary’s internal controls and",
+          "correct": false
+        },
+        {
+          "text": "In order to permit the internal audit function sufficient freedom to pursue its objectives, its",
+          "correct": false
+        },
+        {
+          "text": "Clearly defined terms of reference of the internal audit function should be drafted, setting",
+          "correct": false
+        },
+        {
+          "text": "A key objective is to ensure the completion of audit work carried out by external auditors.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q55",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "55 Merco is a licensed corporation holding a Type 1 licence (dealing in securities). Whenever it",
+      "options": [
+        {
+          "text": "The Code of Conduct expressly requires licensed corporations to obtain detailed client",
+          "correct": false
+        },
+        {
+          "text": "Merco is in breach of the Code of Conduct which expressly forbids the provision of client",
+          "correct": false
+        },
+        {
+          "text": "Merco may be in breach of the Personal Data (Privacy) Ordinance (“PDPO”), particularly",
+          "correct": false
+        },
+        {
+          "text": "Provided that the fees received by Merco from the sale of the information are reasonable,",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q56",
+      "topic": "sec3-2",
+      "chapter": "ch3",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "56 Which ONE of the following statements is CORRECT as regards the position of a company",
+      "options": [
+        {
+          "text": "As compliance with the Codes is a voluntary matter, there are no particular consequences.",
+          "correct": false
+        },
+        {
+          "text": "As the Codes are administered by the Securities and Futures Commission (“SFC”), the",
+          "correct": false
+        },
+        {
+          "text": "As the Securities and Futures Ordinance gives statutory backing to the Codes, the company",
+          "correct": false
+        },
+        {
+          "text": "The company is in breach of the Rules Governing the Listing of Securities on the SEHK",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q57",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "57 Which ONE of the following entities acts as a clearing house for transactions in shares listed",
+      "options": [
+        {
+          "text": "HKFE Clearing Corporation Limited.",
+          "correct": false
+        },
+        {
+          "text": "Hong Kong Exchanges and Clearing Limited.",
+          "correct": false
+        },
+        {
+          "text": "Hong Kong Securities Clearing Company Limited.",
+          "correct": false
+        },
+        {
+          "text": "The SEHK Options Clearing House Limited.",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q58",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "58 In some cases, an issuer will be required to appoint an independent financial adviser (“IFA”).",
+      "options": [
+        {
+          "text": "The IFA needs to submit the declaration of independence in all cases.",
+          "correct": false
+        },
+        {
+          "text": "Only where the requisite number of minority shareholders have challenged the",
+          "correct": false
+        },
+        {
+          "text": "Only where the Securities and Futures Commission requests the submission pursuant to the",
+          "correct": false
+        },
+        {
+          "text": "In general, if the independence of an IFA has been determined and ascertained by the",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q59",
+      "topic": "sec2-1",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "59 Where the Securities and Futures Commission (“SFC”) reasonably believes that a licensed",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    },
+    {
+      "id": "pdf-q60",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "60 A licensed securities dealer (Type 1 regulated activity) which receives and holds client securities",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": false
+        }
+      ],
+      "explanation": "See course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Practice Test Oct 2023"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "paper": "paper1",
+  "title": "Paper 1: Regulatory Framework",
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "Chapter 1: Introduction to Securities Regulation",
+      "description": "Overview of Hong Kong's regulatory framework",
+      "sections": [
+        {
+          "id": "sec1-1",
+          "title": "Regulatory Overview",
+          "content": "Hong Kong has a comprehensive regulatory framework for securities and investments. The main regulatory bodies are:\n\n• **Securities and Futures Commission (SFC)** - Primary regulator for securities, futures, and investment business\n• **Stock Exchange of Hong Kong (SEHK)** - Market operator and self-regulatory organization\n• **Hong Kong Monetary Authority (HKMA)** - Responsible for banking sector\n\nThe framework aims to:\n- Protect investors\n- Maintain fair and orderly markets\n- Promote market integrity\n- Manage systemic risk",
+          "keywords": ["SFC", "SEHK", "HKMA", "regulation"]
+        },
+        {
+          "id": "sec1-2",
+          "title": "Key Legislation",
+          "content": "Main laws governing the securities market:\n\n**Securities and Futures Ordinance (SFO)**\n- Primary legislation governing securities and derivatives markets\n- Covers licensing, conduct of business, market conduct\n- Enforced by the SFC\n\n**Companies Ordinance (CO)**\n- Governs company formation, management, and corporate governance\n- Applies to listed companies\n\n**Financial Reporting Council Ordinance**\n- Establishes standards for financial reporting and auditing",
+          "keywords": ["SFO", "Companies Ordinance", "legislation"]
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "Chapter 2: Securities and Futures Commission (SFC)",
+      "description": "Structure and functions of the SFC",
+      "sections": [
+        {
+          "id": "sec2-1",
+          "title": "SFC Structure and Functions",
+          "content": "**Establishment**\n- Established under the Securities and Futures Commission Ordinance\n- Statutory body responsible for regulating securities, futures, and derivatives markets\n\n**Key Functions**\n1. Licensing and regulation of intermediaries\n2. Market surveillance and enforcement\n3. Policy development\n4. Consumer protection\n5. International cooperation\n\n**Governance**\n- Governed by a Board of Directors\n- Chief Executive Officer leads the organization",
+          "keywords": ["SFC", "functions", "regulatory body"]
+        },
+        {
+          "id": "sec2-2",
+          "title": "SFC Regulatory Powers",
+          "content": "**Licensing Authority**\n- Issues licenses to conduct securities business\n- Imposes conditions on licenses\n- Can suspend or revoke licenses\n\n**Investigative and Enforcement Powers**\n- Power to investigate breaches of securities laws\n- Power to bring disciplinary action\n- Power to impose fines and sanctions\n- Power to obtain documents and information\n\n**Rule-Making Authority**\n- Issues guidelines on market conduct\n- Issues codes and circulars\n- Works with SEHK on market rules",
+          "keywords": ["licensing", "enforcement", "powers"]
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "Chapter 3: Stock Exchange of Hong Kong",
+      "description": "Market operations and rules",
+      "sections": [
+        {
+          "id": "sec3-1",
+          "title": "SEHK Functions and Structure",
+          "content": "**Role of SEHK**\n- Operates the stock market\n- Sets and enforces market rules\n- Processes and settles trades\n- Maintains fair and orderly market\n\n**Organization**\n- Market division for equities\n- Derivatives markets\n- Listing division\n- Surveillance and compliance team\n\n**Self-Regulatory Organization (SRO)**\n- SEHK operates as an SRO under SFC supervision\n- Responsible for market participant conduct\n- Enforces listing rules and market conduct rules",
+          "keywords": ["SEHK", "market operator", "SRO"]
+        },
+        {
+          "id": "sec3-2",
+          "title": "Listing Rules",
+          "content": "**Purpose of Listing Rules**\n- Protect investors\n- Maintain market confidence\n- Ensure standard of disclosure\n\n**Key Requirements**\n- Financial disclosure requirements\n- Corporate governance standards\n- Related party transaction rules\n- Continuing obligations for listed companies\n- Directors' duties\n\n**Listing Categories**\n- Main Board - established companies\n- GEM (Growth Enterprise Market) - growing companies",
+          "keywords": ["listing", "requirements", "disclosure"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1686 @@
+{
+  "paper": "paper1",
+  "title": "Paper 1: Q&A Questions",
+  "questions": [
+    {
+      "id": "pdf-q1",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following statements concerning participantship of Hong Kong Futures Exchange Limited (“HKFE”) or HKFE Clearing Corporation Limited (“HKCC”) is INCORRECT? 關於在香港期貨交易所有限公司（“期交所”）或香港期貨結算有限公司（“期貨結算所”） 的參與者資格，下列哪一項陳述是不正確的？",
+      "options": [
+        {
+          "text": "An HKFE trading participant must become a member of HKCC.",
+          "correct": false
+        },
+        {
+          "text": "Every HKCC participant is entitled to record, register and clear contracts entered into by itself.",
+          "correct": false
+        },
+        {
+          "text": "Participants of HKFE who deal in futures contracts for their clients (Type 2 regulated activity) in Hong Kong must be licensed by the Securities and Futures Commission.",
+          "correct": false
+        },
+        {
+          "text": "The terms broker, trader and merchant trader are used to denote different categories of HKFE participants.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q2",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "As stated in the Code of Conduct for Persons Licensed by or Registered with the Securities and Futures Commission, which ONE of the following statements on employee dealings in securities and futures contracts in their personal accounts is INCORRECT? 《證券及期貨事務監察委員持牌人或註冊人操守準則》列明，下列哪一項關於僱員於其 私人帳戶進行證券及期貨合約交易的陳述是不正確的？",
+      "options": [
+        {
+          "text": "An intermediary must have a written policy on employee dealings.",
+          "correct": false
+        },
+        {
+          "text": "Employees should identify all related accounts and report them to senior management.",
+          "correct": false
+        },
+        {
+          "text": "Employees must deal through their employing companies or their affiliates.",
+          "correct": false
+        },
+        {
+          "text": "Any employee transactions should be separately recorded and identified in an intermediary’s records.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q3",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "In order to protect the interests of clients, an intermediary should establish appropriate compliance policies concerning which of the following? I Handling of client complaints. II Staff personal account dealings. III Prevention of money laundering. IV Proper record keeping of staff arrivals and departures. 為保障客戶利益，中介人應制定關於下列哪幾方面的監察政策？ I 處理客戶投訴。 II 職員個人帳戶交易。 III 洗錢活動的防範。 IV 適當地保存職員上班和下班的紀錄。",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV I、II、III及IV",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q4",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Part XV of the Securities and Futures Ordinance requires certain persons to disclose their interests in the share capital of a listed company. Which ONE of the following goals of financial market regulation reflects this requirement? 《證券及期貨條例》第 XV 部規定某些人士披露他們在上市公司股本中的權益。下列哪 一個監管金融市場的目標反映該規定？",
+      "options": [
+        {
+          "text": "The protection of minority shareholders.",
+          "correct": false
+        },
+        {
+          "text": "The need for greater transparency in the market.",
+          "correct": false
+        },
+        {
+          "text": "The creation of a level playing field.",
+          "correct": false
+        },
+        {
+          "text": "The need to criminalise insider dealing.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q5",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Under what circumstances may an individual investor who is treated as a professional investor (“PI”) require its intermediary to cease to treat it as a PI? 在什麼情況下，一名被視為專業投資者的個人投資者可要求其中介人停止視其為專業投 資者？",
+      "options": [
+        {
+          "text": "The investor may only do so at anytime within 14 working days after the consent to be treated as a PI has been signed.",
+          "correct": false
+        },
+        {
+          "text": "The investor may require the intermediary to stop treating it as a PI at any time.",
+          "correct": false
+        },
+        {
+          "text": "In general, investors that meet the PI requirements may only cease to be treated as a PI if the intermediary agrees.",
+          "correct": false
+        },
+        {
+          "text": "The investor may only do so where its investment portfolio falls below the specified amount.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q6",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following is NOT a form of market misconduct that can be dealt with by the Market Misconduct Tribunal? 下列哪一項並非一類市場失當行為審裁處可以處理的市場失當行為？",
+      "options": [
+        {
+          "text": "Insider dealing.",
+          "correct": false
+        },
+        {
+          "text": "Stock market manipulation.",
+          "correct": false
+        },
+        {
+          "text": "Boiler room activities.",
+          "correct": false
+        },
+        {
+          "text": "Price rigging.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q7",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which of the following situations may be PROHIBITED by the provisions relating to unsolicited calls in the Securities and Futures Ordinance? I A Stockco salesperson makes a telephone cold call to Jack, a potential new client, to offer securities margin financing facilities. II A Frankleco salesperson makes a personal visit to offer a television contract which includes a channel providing general stock market information. III David receives a call from a person he does not know, who offers him life insurance cover. IV During an unexpected visit from a stock broker salesperson, Elizabeth, a potential new client, enters into an investment agreement. 以下哪些情況受《證券及期貨條例》有關未獲邀約造訪的條文所禁止？ I 施託公司的營業員擅自致電其準新客戶積克，向他推銷證券保證金融資服務。 II 法蘭高公司的營業員作出個人探訪，藉以推銷電視合約，當中包括提供一般股票市 場資訊的頻道。 III 大衛收到他不認識的人士的來電，向他推銷壽險保障。 IV 在某股票經紀行營業員的一次未經預約的造訪期間，準新客戶依利沙伯訂立投資協 議。",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q8",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following is a requirement in the Guideline on Anti-Money Laundering and Counter-Financing of Terrorism issued by the Securities and Futures Commission? 下列哪一項是證券及期貨事務監察委員會發出的《打撃洗錢及恐怖分子資金籌集指引》 的規定？",
+      "options": [
+        {
+          "text": "Records of transactions which a licensed corporation considers suspicious should be kept in a location specially designated for that purpose.",
+          "correct": false
+        },
+        {
+          "text": "Licensed corporations should adopt a risk-based approach in performing customer due diligence.",
+          "correct": false
+        },
+        {
+          "text": "Licensed corporations need to be familiar with recognising a suspicious transaction but they should only report it once their suspicions are confirmed.",
+          "correct": false
+        },
+        {
+          "text": "A licensed corporation should immediately freeze the account of any client whom it considers to be suspicious.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q9",
+      "topic": "sec3-2",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Good corporate governance of a listed issuer generally features which of the following? I The issuer has established an independent audit committee. II The board has established a remuneration committee with the function to review the salaries of junior staff. III The roles of the chairman and the chief executive officer are undertaken by different persons. IV The board of directors has committed to increase transparency and disclosure to shareholders. 上市發行人的良好企業管治，普遍具備下列哪些特點？ I 該發行人設立了獨立的審計委員會。 II 董事局成立了薪酬委員會，其職能是檢討初級職員的薪金。 III 由不同人士出任主席及行政總裁。 IV 董事局致力增加透明度及向股東作出披露。",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV I、II、III及IV",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q10",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Fumeco, a newly licensed fund manager (Type 9 regulated activity), is a small start-up fund management operation. Which ONE of the following statements is CORRECT as regards whether Fumeco is required to have a compliance officer under the Fund Manager Code of Conduct (“FMCC”)? 七海公司是新獲發牌的基金經理（第 9類受規管活動），從事小型創業基金管理業務。關 於七海公司是否須根據《基金經理操守準則》委任一名合規主任，下列哪一項陳述是正 確的？",
+      "options": [
+        {
+          "text": "Fumeco must appoint a compliance officer as all licensed fund managers are obliged under the FMCC to appoint one.",
+          "correct": false
+        },
+        {
+          "text": "As Fumeco is a small operation, the FMCC does not require it to have a compliance officer provided that it has appointed external advisers, such as a law firm, to advise on compliance matters.",
+          "correct": false
+        },
+        {
+          "text": "The Securities and Futures Commission normally allows newly licensed corporations such as Fumeco a one-year grace period during which time they do not need to have a compliance officer.",
+          "correct": false
+        },
+        {
+          "text": "It is up to Fumeco to decide whether or not it wishes to appoint a compliance officer as there is no specific requirement in the FMCC in this regard.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q11",
+      "topic": "sec2-1",
+      "chapter": "ch2",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Secco is a licensed securities dealer (Type 1 regulated activity). A few of Secco’s foreign clients have been using as a mailing address the home address of one of Secco’s junior dealing staff, Sally. Although Sally has not taken a holiday for several years, she is now on an extended holiday overseas and cannot be contacted. Is there anything to be concerned about under the circumstances? 相思公司是持牌證券交易商（第 1類受規管活動）。相思公司的幾名外國客戶以相思公司 的初級交易員周小姐的住址作為他們郵寄地址。雖然周小姐在過去幾年沒有放年假，她 現正在海外享受一個悠長的假期，因而無法與其聯絡。在這情況下，可有什麼地方須要 關注？",
+      "options": [
+        {
+          "text": "Yes, allowing clients to use Sally’s address puts Secco in breach of the Personal Data (Privacy) Ordinance.",
+          "correct": false
+        },
+        {
+          "text": "Yes, Secco must make arrangements with the relevant clients to use another mailing address while Sally is away.",
+          "correct": false
+        },
+        {
+          "text": "Yes, Secco should consider whether Sally could be involved in any malpractices including a money laundering operation.",
+          "correct": false
+        },
+        {
+          "text": "No, provided that the clients have voluntarily elected to use Sally’s home address and acknowledged the consequences should Sally not be at home.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q12",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Lance is offered a job as a manager of the equity sales department in a stockbroking company and intends to apply for a licence issued by the Securities and Futures Commission. Which of the following circumstances are likely to bring his fitness and properness into question? I He has a criminal record relating to a failed property transaction. II The Law Society of Hong Kong has banned him from acting as a solicitor. III He studied economics at university but failed to complete the course successfully. IV He has been banned by the court from acting as a director. 蘭斯獲得一間股票經紀公司聘請為其股票營業部的經理，現擬向證券及期貨事務監察委 員會申請牌照。以下哪些情況將有可能影響他的適當人選資格？ I 他因告吹的物業交易而有刑事紀錄。 II 香港律師會禁止他擔任律師。 III 他在大學攻讀經濟學，但未有成功完成課程。 IV 他曾被法庭禁止擔任董事職位。",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and IV only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q13",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Which of the following persons may be registered as a clearing participant of The SEHK Options Clearing House Limited? 下列哪些人士可以註冊為香港聯合交易所期權結算所有限公司的結算參與者？",
+      "options": [
+        {
+          "text": "Options Trading Exchange Participant of The Stock Exchange of Hong Kong Limited.",
+          "correct": false
+        },
+        {
+          "text": "Person licensed by or registered with the Securities and Futures Commission for Type 1 regulated activities (dealing in securities).",
+          "correct": false
+        },
+        {
+          "text": "Registered institution meeting the minimum net worth assets requirement and having entered into a clearing agreement in the specified form.",
+          "correct": false
+        },
+        {
+          "text": "Participant of Hong Kong Futures Exchange Limited.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q14",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Are certified public accountants whose activities fit into the description of Type 4 (advising on securities) regulated activity required to obtain licences from the Securities and Futures Commission? 會計師所從事的活動，若符合第 4類受規管活動（就證券提供意見）的描述，這些會計 師是否須向證券及期貨事務監察委員會取得牌照？",
+      "options": [
+        {
+          "text": "No, certified public accountants are exempted as they are regulated by the accounting profession.",
+          "correct": false
+        },
+        {
+          "text": "No, provided that the activities are carried out wholly incidental to their profession.",
+          "correct": false
+        },
+        {
+          "text": "Yes, there are no special exemptions for certified public accountants conducting regulated activities.",
+          "correct": false
+        },
+        {
+          "text": "Yes, as special exemptions for certified public accountants are only available for activities concerning Type 9 regulated activity (asset management).",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q15",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which of the following items are regulated by subsidiary legislation under the Securities and Futures Ordinance? I For different types of licensed corporations, the required minimum profit ratio on capital employed by the licensed corporations in order to retain their licensed status. II The types of records required to be kept by the associated entities of licensed corporations. III The means by which investors can claim compensation in respect of losses incurred due to unusual market volatility. IV The ways in which licensed corporations are required to handle money received from clients. 下列哪些項目受《證券及期貨條例》的附屬法例所監管？ I 適用於各類持牌法團為保留其持牌身份所需的最低限度的資本溢利比率。 II 須由持牌法團的有聯繫實體保存的紀錄種類。 III 投資者在市場異常波動下蒙受損失時，可以索取賠償的方法。 IV 持牌法團處理從客戶接收到的款項的方法。",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV I、II、III及IV",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q16",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "In the context of the Securities and Futures Ordinance, which ONE of the following statements CORRECTLY describes a distinctive aspect of civil law as compared to criminal law? 在《證券及期貨條例》的範疇內，下列哪一句陳述正確地描述民事法與刑事法的差異之 處？",
+      "options": [
+        {
+          "text": "The imprisonment and fines imposed under civil law are not as harsh as those under criminal law.",
+          "correct": false
+        },
+        {
+          "text": "Civil law aims to provide a remedy to the person who suffered a loss as a result of the wrongdoing rather than to punish the wrongdoer.",
+          "correct": false
+        },
+        {
+          "text": "The standard of proof of claim for civil case is “beyond reasonable doubt”, where the standard is “the balance of probabilities” in criminal case.",
+          "correct": false
+        },
+        {
+          "text": "Once a person has been convicted of a criminal offence, it will not be possible to pursue the person under civil law for the same offence.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q17",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "An intermediary enters into a client agreement as required by the Code of Conduct for Persons Licensed by or Registered with the Securities and Futures Commission (“Code of Conduct”). In the agreement, the intermediary provides written risk disclosure statements as required by the Code of Conduct. Which ONE of the following statements is CORRECT as regards the intermediary's compliance with the Code of Conduct? 某中介人按照《證券及期貨事務監察委員會持牌人或註冊人操守準則》（“《操守準則》”） 的規定訂立客戶協議。該中介人在協議中按照《操守準則》的規定，提供書面風險披露 聲明。關於該中介人是否符合《操守準則》，下列哪一項陳述是正確的？",
+      "options": [
+        {
+          "text": "The intermediary has fully complied with the requirements of the Code of Conduct by including the written risk disclosure statements.",
+          "correct": false
+        },
+        {
+          "text": "To comply with the Code of Conduct, the intermediary is also required, among other things, to obtain an acknowledgement of the receipt from the client of these written risk disclosure statements.",
+          "correct": false
+        },
+        {
+          "text": "To comply with the Code of Conduct, the intermediary is also required to obtain from the client a signed waiver of liability relating to the risk of the client losing money.",
+          "correct": false
+        },
+        {
+          "text": "The Code of Conduct gives the intermediary the discretion to provide risk disclosure statements in either English or Chinese to the client.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q18",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Druco holds a Type 1 licence (dealing in securities) and regularly receives client assets in Hong Kong. However, it now wishes to have the client assets held by another entity. Which of the following entities will Drucobe able to use in this regard? I Bigco, a foreign bank authorised to operate in Hong Kong. II Sekco, a licensed securities dealer, in the case of client securities collateral deposited under financial accommodation arrangements. III An approved introducing agent. IV An associated entity of Druco. 杜魯門公司持有第1類牌照（證券交易），並定期在香港收取客戶資產。可是，該公司如 今希望由另一間機構持有那些資產。杜魯門公司在這方面可以利用下列哪些機構？ I 甲公司，它是一間獲准在香港營業的外國銀行。 II 乙公司，它是根據財務通融安排存入客戶證券抵押品的持牌證券交易商。 III 核准介紹代理人。 IV 杜魯門公司的有聯繫實體。",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q19",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following statements is CORRECT as regards whether a company may make loans to its directors? 關於公司是否可以向其董事提供貸款，下列哪一項陳述是正確的？",
+      "options": [
+        {
+          "text": "A company may make loans to its directors but only to the managing director or non- executive directors.",
+          "correct": false
+        },
+        {
+          "text": "A company may make loans to the directors of its holding company.",
+          "correct": false
+        },
+        {
+          "text": "Although a company cannot make loans to its directors, it can make loans to a company in which a director has a controlling interest.",
+          "correct": false
+        },
+        {
+          "text": "A company may not make loans to any of its directors without the approval of its members.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q20",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Fruco, a licensed securities dealer (Type 1 regulated activity), has just opened a discretionary account for Mrs. Jun, a retail client. In which ONE of the following circumstances will Fruco be in breach of the Code of Conduct for Persons Licensed by or Registered with the Securities and Futures Commission? 費城公司是持牌證券交易商（第 1類受規管活動），該公司剛剛為散戶鍾太太開立了一個 委託帳戶。在下列哪一個情況下，費城公司違反了《證券及期貨事務監察委員會持牌人 或註冊人操守準則》？",
+      "options": [
+        {
+          "text": "The discretionary authority has been given in writing and signed by Fruco and Mrs. Jun, but not by the person authorised to operate her account.",
+          "correct": false
+        },
+        {
+          "text": "The discretionary authority specifies that Grenco, another intermediary which will act as an agent of Fruco, may operate the account.",
+          "correct": false
+        },
+        {
+          "text": "Fruco has designated Mrs. Jun’s account as a discretionary account even though the discretionary authority places various limits on the account’s trading activities.",
+          "correct": false
+        },
+        {
+          "text": "Mrs. Jun signed the discretionary authority in person at Fruco’s office but as Mrs. Jun had the time to read the terms of the discretionary authority prior to coming to its office, Fruco did not explain the terms of the discretionary authority to Mrs. Jun.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q21",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which of the following matters does Part IVA of the Securities and Futures Ordinance cover in relation to open-ended fund companies (“OFCs”)? I The naming of OFCs. II The issuance of redeemable shares. III How OFCs’ shares are to be priced. IV Administration matters concerning the directors of OFCs. 《證券及期貨條例》第 IVA部涵蓋下列哪些有關開放式基金型公司的事宜？ I 開放式基金型公司的命名。 II 發行可贖回股份。 III 開放式基金型公司股份如何被定價。 IV 涉及開放式基金型公司的董事的行政事宜。",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV I、II、III及IV",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q22",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Under the Securities and Futures (Contract Notes, Statements of Account and Receipts) Rules, which of the following are required to be done by intermediaries in respect of daily or monthly statements of account? I Daily statements of account must be provided to the clients by the end of the second business day after the related margined transactions have taken place. II Daily statements of account must be provided to securities margin financing clients in respect of specified changes. III Daily statements of account must be provided to clients in respect of their margined transactions. IV Monthly statements of account must be provided to all clients unless there is no activity whatsoever on their accounts during the month and their accounts have no balance at the end of the month. 根據《證券及期貨（成交單據、戶口結單及收據）規則》，中介人必須對戶口日或月結單 作出下列哪些事宜？ I 在進行有關保證金交易後的第二個營業日結束之前，必須向客戶發出戶口日結單。 II 必須就指明的變動向保證金融資客戶提供戶口日結單。 III 必須向客戶提供有關其保證金交易的戶口日結單。 IV 除非有關戶口在該月內無任何活動且在月底並沒有結餘，否則，必須向所有客戶提 供戶口月結單。",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV I、II、III及IV",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q23",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "In which ONE of the following circumstances is a contract note NOT required to be prepared for a client of a licensed corporation? 在下列哪一個情況下，無須為持牌法團的客戶製備成交單據？",
+      "options": [
+        {
+          "text": "The intermediary has dealt in securities on behalf of the client.",
+          "correct": false
+        },
+        {
+          "text": "The intermediary has entered into futures contracts on behalf of the client.",
+          "correct": false
+        },
+        {
+          "text": "The intermediary has entered into leveraged foreign exchange contracts on behalf of the client.",
+          "correct": false
+        },
+        {
+          "text": "The intermediary has advised the client in respect of an initial public offering.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q24",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which of the following measures taken by Suegco, a licensed corporation, will be considered by the Securities and Futures Commission to be appropriate measures regarding risk management? I Suegco has an established policy of only appointing risk management staff who are suitably qualified and experienced. II Suegco has set controls which limit the risk of loss due to client default or changing market conditions to acceptable levels. III Suegco has evaluated the risks relevant to its business once and considered that to be sufficient control. IV Suegco has committed to conducting a review of its risk management policies and procedures whenever there is a significant change in its business, operations or key personnel. 下列哪些由白雲公司（持牌法團）採取的措施，會被證券及期貨事務監察委員會視為適 當的風險管理措施？ I 白雲公司有一個既定政策：只聘用具備適當資歷及經驗的風險管理職員。 II 白雲公司設定了監控措施，使其因客戶失責或市況轉變而蒙受損失的風險，得以維 持在可接受的水平。 III 白雲公司已評估與其業務有關的風險一次，並認為這是足夠的監控措施。 IV 白雲公司承諾：在其業務、運作或主要職員出現重大變動時，檢討其風險管理政策 及程序。",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV I、II、III及IV",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q25",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following statements regarding money laundering is INCORRECT? 下列哪一項與洗錢有關的陳述是不正確的？",
+      "options": [
+        {
+          "text": "A person commits an offence if he uses any property, that is known or believed to be any person’s proceeds from drug trafficking, to borrow money.",
+          "correct": false
+        },
+        {
+          "text": "Money laundering is the process by which the use of donations received from charitable organisations is changed to support the personal business development of the founders of the organisation.",
+          "correct": false
+        },
+        {
+          "text": "It is an offence if a person who knows that a disclosure has been made to the Joint Financial Intelligence Unit, discloses such information to another person.",
+          "correct": false
+        },
+        {
+          "text": "Where a person suspects that any property relates to drug trafficking, he must disclose that suspicion to an authorised officer.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q26",
+      "topic": "sec2-1",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following activities is regulated by a financial services regulator? 以下哪一項活動受金融服務監管機構監管？",
+      "options": [
+        {
+          "text": "Jack earns money from operating a property development business and asks Peter to act as the custodian of the money without remuneration.",
+          "correct": false
+        },
+        {
+          "text": "Bigg & Co rents out its factory to Ahoyco, an electronics manufacturer.",
+          "correct": false
+        },
+        {
+          "text": "Mary undertakes the business of providing loans at interest, which helps Johan set up a woodchip factory.",
+          "correct": false
+        },
+        {
+          "text": "Forumco invests money in setting up and operating Akleco’s plastics business.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q27",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "In the course of a formal investigation into suspected market manipulation, the investigator appointed by the Securities and Futures Commission requests Susan to attend an interview. Susan is a private investor. Which of the following statements are CORRECT? I As a private investor, Susan does not have any legal obligation to attend the interview. II As a private investor, Susan is under no legal obligation to provide any explanation as to any matter raised in the investigation. III If Susan deliberately gives false information during the interview, she can be convicted of an offence. IV If Susan deliberately produces to the investigator a document which is false in a material way, she can be convicted of an offence. 在對懷疑市場操控進行正式調查時，證券及期貨事務監察委員會委任的調查員要求蘇珊 出席會面。蘇珊是私人投資者。以下哪些陳述是正確的？ I 作為私人投資者，蘇珊並無法律義務出席會面。 II 作為私人投資者，蘇珊在法律上並無責任對調查事項作出解釋。 III 在會面期間，如蘇珊故意提供虛假資料，她可被裁定犯罪。 IV 若蘇珊故意向調查員提供具關鍵性的虛假文件，她可被裁定犯罪。",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q28",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "When references are made to the Securities and Futures Commission (“SFC”) adopting “disclosure-based” regulation, they refer to the SFC focusing on which ONE of the following approaches to its regulatory mandate? 當提及證券及期貨事務監察委員會（“證監會”）採取「以披露為本」的監管制度時，這 表示證監會把其監管權力集中在下列哪一個方式？",
+      "options": [
+        {
+          "text": "To protect Hong Kong’s financial markets by making informed judgements as to who should have access to the market place based on the quality and standing of the persons involved.",
+          "correct": false
+        },
+        {
+          "text": "To protect investors through the disclosure of information by relevant participants in the market, such as by listed companies.",
+          "correct": false
+        },
+        {
+          "text": "To protect the market through the disclosure of the quality of intermediaries participating in the market.",
+          "correct": false
+        },
+        {
+          "text": "To protect intermediaries in the market by ensuring that investors consider the merits of their investment decisions.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q29",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "The Securities and Futures Commission may grant a temporary licence: I for a total period of up to 4 months over a 24-month period for an individual. II for a total period of up to 6 months over a 24-month period for an individual. III for a period not exceeding 3 months for a corporation. IV only to a corporation which principally conducts business in Hong Kong. 證券及期貨事務監察委員會： I 可向個人批給在一段 24個月的期間內總時間最多為 4個月的短期牌照。 II 可向個人批給在一段 24個月的期間內總時間最多為 6個月的短期牌照。 III 可向法團批給一段為期不超過 3個月的短期牌照。 IV 只可向主要在香港經營業務的法團批給短期牌照。",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q30",
+      "topic": "sec2-1",
+      "chapter": "ch2",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which of the following statements concerning responsible officers of a licensed corporation are CORRECT? I Every individual executive director is required to be approved as a responsible officer. II A licensed corporation must have at least two responsible officers. III Licensed corporations which do not hold client assets may apply for an exemption from the responsible officer requirements. IV Only directors and other senior management who are not engaged in the regulated activity may be appointed as responsible officers. 下列哪些有關持牌法團負責人員的陳述是正確的？ I 每名個人執行董事須獲核准成為負責人員。 II 持牌法團必須有至少兩名負責人員。 III 並無持有客戶資產的持牌法團，可以申請豁免遵守負責人員的規定。 IV 只有並没有參與受規管活動的董事及其他高級管理層才能獲委任為負責人員。",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q31",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "OkCo is an open-ended fund company, but it has voluntarily decided to terminate the fund. Which ONE of the following courses of action is appropriate having regard to the obligations of OkCo under the Code on Open-Ended Fund Companies? 好好公司是一家開放式基金型公司，但它已決定自願終止基金。考慮到好好公司在《開 放式基金型公司守則》下的責任，下列哪一項是應採取的合適行動？",
+      "options": [
+        {
+          "text": "OkCo must instruct the investment manager to liquidate OkCo’s assets as soon as reasonably practicable.",
+          "correct": false
+        },
+        {
+          "text": "OkCo must first confirm to the Securities and Futures Commission (“SFC”) that it is solvent and give reasons for the termination.",
+          "correct": false
+        },
+        {
+          "text": "OkCo must appoint a special auditor approved by the SFC to carry out a termination audit.",
+          "correct": false
+        },
+        {
+          "text": "OkCo must first cancel its registration with the SFC before proceeding to clear all liabilities and return the assets to the shareholders.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q32",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which of the following are core requirements for a person to be licensed as a representative of a licensed securities dealer (Type 1 regulated activity)? The person MUST: I possess relevant experience and educational qualifications. II be at least 21 years old. III not be involved in the management of an insolvent corporation. IV have at least 3 years of working experience with an intermediary to conduct Type 1 regulated activity. 一名個人要獲發牌照成為持牌證券交易商（第 1 類受規管活動）的代表，必須符合下列 哪些主要的要求？ 該人必須： I 擁有相關經驗及學歷。 II 年滿21歲或以上。 III 沒有參與管理無力償債的法團。 IV 擁有在進行第1類受規管活動的中介人裏工作至少 3年的經驗。",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV I、II、III及IV",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q33",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which of the following will cause Filco, an approved introducing agent, to be in breach of regulations applicable to it? I Filco refuses to hold client assets in respect of an introduction made by it. II Filco has a negative liquid capital balance. III Filco advises the clients, whom it has introduced to stockbrokers, on their securities investment decisions. IV Filco’s paid-up share capital is less than HKD 100,000. 費城公司是核准介紹代理人。下列哪些情況會使費城公司違反適用於它的規例？ I 費城公司拒絕就其介紹的業務持有客戶資產。 II 費城公司的速動資金結餘出現負數。 III 費城公司向由該公司介紹予股票經紀的客戶就其證券投資提供意見。 IV 費城公司的繳足股本少於 100,000港元。",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and IV only",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q34",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "The term “credit risk”, in the context of an intermediary reviewing the services it is prepared to extend to certain retail clients, refers to: 就某中介人正在覆核它準備提供予若干散戶的服務而言，「信貸風險」一詞是指：",
+      "options": [
+        {
+          "text": "the risk that the intermediary may suffer losses due to adverse movements in the market value of its assets or liabilities.",
+          "correct": false
+        },
+        {
+          "text": "the rating assigned to a client by the Hong Kong Monetary Authority.",
+          "correct": false
+        },
+        {
+          "text": "the risk of a client defaulting on his obligations to the intermediary or being unable to perform his part of a contract.",
+          "correct": false
+        },
+        {
+          "text": "the risk of a client providing false information about his investment experience.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q35",
+      "topic": "sec2-1",
+      "chapter": "ch2",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which of the following matters do applicable regulations require a licensed credit rating agency (Type 10 regulated activity) to consider before it decides to undertake a rating exercise? I Whether the remuneration received for the rating is within the prescribed upper and lower limits. II The experience and skills of its personnel. III Its resources available for undertaking the exercise. IV The quality of information it will have access to. 根據適用規例的規定，持牌信貸評級機構（第 10 類受規管活動）在決定進行評級前須考 慮以下哪些事項？ I 就評級收取的報酬是否在訂明的上下限範圍內。 II 其人員的經驗及技能。 III 其可使用以進行評級的資源。 IV 其可取得的資料的質素。",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV I、II、III及IV",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q36",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Jackson has recently left Bigco, a large and well-established investment bank, to establish Newco, a small company which has just obtained from the Securities and Futures Commission (“SFC”) a Type 6 licence (advising on corporate finance). Which ONE of the following statements CORRECTLY reflects an important consideration for Jackson when establishing internal controls and procedures for Newco? 周先生最近離開大人公司（一間信譽卓著的大型投資銀行），成立新威公司。新威公司是 小型企業，剛從證券及期貨事務監察委員會（“證監會”）取得第 6 類牌照（就機構融資 提供意見）。為新威公司建立內部監控措施及程序時，下列哪一項陳述正確地反映一個周 先生應考慮的重要因素？",
+      "options": [
+        {
+          "text": "The SFC normally gives newly licensed companies a grace period of up to 3 months during which time it does not expect newly licensed companies to have any internal control procedures.",
+          "correct": false
+        },
+        {
+          "text": "Jackson should ensure that Newco adopts the same internal controls and divisions of responsibilities as are present in Bigco.",
+          "correct": false
+        },
+        {
+          "text": "Newco must appoint a compliance adviser acceptable to the SFC for the first two years of Newco’s operation.",
+          "correct": false
+        },
+        {
+          "text": "The SFC does not expect to see complicated systems of segregation of functions in smaller companies provided that other controls are put in place to compensate for the small size and small number of staff.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q37",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "easy",
+      "type": "multiple-choice",
+      "question": "A person attempts to induce others to enter into futures contracts. That person is: 某人企圖誘使他人訂立期貨合約：",
+      "options": [
+        {
+          "text": "conducting the regulated activity of advising on futures contracts (Type 5 regulated activity) and should be licensed.",
+          "correct": false
+        },
+        {
+          "text": "conducting the regulated activity of dealing in futures contracts (Type 2 regulated activity) and should be licensed.",
+          "correct": false
+        },
+        {
+          "text": "not required to be regulated and licensed provided that such activity is conducted only amongst friends and relatives.",
+          "correct": false
+        },
+        {
+          "text": "committing the offence of market misconduct under the Securities and Futures Ordinance.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q38",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Stockco has noticed that some interest has accumulated on the client money account belonging to Sally. Which ONE of the following courses of action would be appropriate to take with regard to the interest? 國強公司發現屬辛小姐的客戶款項帳戶累積了一些利息，就有關利息適宜採取下列哪一 項行動？",
+      "options": [
+        {
+          "text": "Stockco should pay the interest to Sally unless otherwise agreed with Sally in writing.",
+          "correct": false
+        },
+        {
+          "text": "Stockco is entitled to retain the interest unless Sally previously instructed Stockco to deposit the money into an interest bearing bank account.",
+          "correct": false
+        },
+        {
+          "text": "Stockco is entitled to retain the interest whether or not Sally previously instructed Stockco to deposit the money into an interest bearing bank account.",
+          "correct": false
+        },
+        {
+          "text": "Stockco is required to pay the interest into the Investor Compensation Fund.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q39",
+      "topic": "sec2-1",
+      "chapter": "ch2",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Henry is a client of Finco, a licensed securities margin financier (Type 8 regulated activity). Henry has acquired securities under Finco’s margin arrangements and now wishes to make a further drawdown against his margin account to facilitate the continued holding of those securities. May he do so? 王先生是持牌證券保證金融資人（第 8類受規管活動）中山公司的客戶。王先生在中山 公司的保證金安排下購入一些證券，如今希望從他的保證金帳戶進一步提取款項，以便 繼續持有那些證券。他能否這麼做？",
+      "options": [
+        {
+          "text": "Yes, provided that the total amount of loan outstanding in Henry's account does not exceed the realisable value of his securities.",
+          "correct": false
+        },
+        {
+          "text": "Yes, provided that Henry executes a further pledge of collateral with Finco.",
+          "correct": false
+        },
+        {
+          "text": "No, as Finco is prohibited from extending finance for this purpose.",
+          "correct": false
+        },
+        {
+          "text": "No, unless Henry is a professional investor.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q40",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following statements is CORRECT as regards the money settlement of transactions, on a Delivery Versus Payment basis, between Hong Kong Securities Clearing Company Limited (“HKSCC”) and one of its clearing participants that has executed a number of trades in the course of a trading day? 香港中央結算有限公司（“中央結算公司”）的參與者在某個交易日內執行了多宗交易。 關於中央結算公司與該參與者之間，以貨銀對付的方式為那些交易進行現金交收，下列 哪一項陳述是正確的？",
+      "options": [
+        {
+          "text": "HKSCC will issue to the participant demand and credit notes in respect of each executed trade, prior to the commencement of the next trading day.",
+          "correct": false
+        },
+        {
+          "text": "HKSCC will debit the participant’s bank account in respect of all ‘buy’ transactions on the next trading day, and credit the proceeds of all ‘sell’ transactions to the same account on the settlement day.",
+          "correct": false
+        },
+        {
+          "text": "HKSCC will issue to the participant’s bank a series of debit and credit instructions in order to create, in respect of each separate transaction, an audit trail at the participant’s bank.",
+          "correct": false
+        },
+        {
+          "text": "The money positions for the transactions will be set off against each other, and the net sum will be settled by HKSCC issuing an instruction to the participant’s bank on the settlement day.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q41",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following statements CORRECTLY describes the minimum commission rate chargeable by a broker for executing a transaction on The Stock Exchange of Hong Kong Limited (“SEHK”)? 關於經紀在香港聯合交易所有限公司（“聯交所”）執行交易而收取的最低佣金收費率， 下列哪一項陳述是正確的？",
+      "options": [
+        {
+          "text": "The Securities and Futures Commission revises the minimum commission rate on a yearly basis.",
+          "correct": false
+        },
+        {
+          "text": "The SEHK revises the minimum commission rate on a quarterly basis.",
+          "correct": false
+        },
+        {
+          "text": "There is no requirement for minimum commission rate.",
+          "correct": false
+        },
+        {
+          "text": "The minimum commission rate is 0.5%.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q42",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "How does the Securities and Futures Commission (“SFC”) exercise its regulatory mandate to protect investors in Hong Kong in respect of an authorised collective investment scheme that is proposed to be managed by a management company based in another jurisdiction? 就擬由一設於在其他司法管轄區的管理公司管理的認可集體投資計劃，證券及期貨事務 監察委員會（“證監會”）如何進行其監管任務以保障香港投資者？",
+      "options": [
+        {
+          "text": "The SFC requires that the management company obtains from the SFC a licence to engage in any one of the regulated activities in Hong Kong.",
+          "correct": false
+        },
+        {
+          "text": "The SFC requires that the management company is based in a jurisdiction with an inspection regime acceptable to the SFC.",
+          "correct": false
+        },
+        {
+          "text": "The SFC requires that the management company is based in a jurisdiction that is part of the Mutual Recognition of Funds between the Mainland and Hong Kong.",
+          "correct": false
+        },
+        {
+          "text": "The SFC requires that the management company undertakes to comply with the Code of Conduct for Persons Licensed by or Registered with the Securities and Futures Commission.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q43",
+      "topic": "sec3-2",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following facts about a listing applicant applying for listing on The Stock Exchange of Hong Kong Limited would mean that it is NOT possible for it to list with a weighted voting rights share structure where assuming no waiver is granted? 下列哪一項有關上市申請人於申請在香港聯合交易所有限公司上市的事實，在假設沒有 獲得豁免下，可令該上市申請人不能以不同投票權股份架構上市？",
+      "options": [
+        {
+          "text": "Its revenue for the most recent financial year is HKD 876 million.",
+          "correct": false
+        },
+        {
+          "text": "Its market capitalisation at the time of listing is HKD 8.9 billion.",
+          "correct": false
+        },
+        {
+          "text": "It is not a biotech company.",
+          "correct": false
+        },
+        {
+          "text": "It is a company involved in developing and applying financial technology in the wholesale banking sector.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q44",
+      "topic": "sec3-2",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following transactions entered into by a company listed on The Stock Exchange of Hong Kong Limited (“SEHK”) is regarded as a notifiable transaction for the purposes of the Rules Governing the Listing of Securities on the SEHK? 就《香港聯合交易所有限公司（“聯交所”）證券上市規則》而言，在聯交所上市的公司 進行下列哪一項交易，會被視為須予公佈的交易？",
+      "options": [
+        {
+          "text": "A transaction not in the ordinary course of business.",
+          "correct": false
+        },
+        {
+          "text": "Any continuing transaction with a connected person.",
+          "correct": false
+        },
+        {
+          "text": "Any acquisition of property from another company listed on the SEHK.",
+          "correct": false
+        },
+        {
+          "text": "A very substantial disposal of its core assets.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q45",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "The possible sanctions that the court may impose on a person who is convicted of insider dealing include which of the following? I An imprisonment order. II A monetary fine. III A cold shoulder order. IV A director disqualification order. 對於觸犯內幕交易而被定罪的人士，法庭可以向他施加下列哪些制裁？ I 監禁令。 II 罰款。 III 冷淡對待令。 IV 取消董事資格令。",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": false
+        },
+        {
+          "text": "III and IV only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV I、II、III及IV",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q46",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Where a private company incorporated in Hong Kong under the Companies Ordinance (“CO”) (which is not in the same group as a listed company) wishes to appoint directors that are other companies instead of individuals. Which ONE of the following statements is CORRECT? 一家在《公司條例》下於香港成立的私人公司（並非上市公司集團的成員），有意委任其 他公司而非個人作為董事。下列哪一項陳述是正確的？",
+      "options": [
+        {
+          "text": "There is no restriction on this under the CO.",
+          "correct": false
+        },
+        {
+          "text": "The CO requires not less than half of the board be comprised of individual persons.",
+          "correct": false
+        },
+        {
+          "text": "The CO requires at least one director to be an individual person.",
+          "correct": false
+        },
+        {
+          "text": "The CO has removed the ability of companies incorporated in Hong Kong to appoint other companies as directors.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q47",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "According to the objectives underlying the Securities and Futures Ordinance (“SFO”), the SFO is to be administered by a regulator possessing certain characteristics. Which ONE of the following statements is INCORRECT about the regulator possessing such characteristics? 根據《證券及期貨條例》的目標，必須由一個具備若干特點的監管機構執行《證券及期 貨條例》。下列哪一項有關該監管機構具備該等特點的陳述並不正確？",
+      "options": [
+        {
+          "text": "The regulator should have sufficient powers and discretion.",
+          "correct": false
+        },
+        {
+          "text": "The operations of the regulator should be transparent.",
+          "correct": false
+        },
+        {
+          "text": "The decisions of the regulator should not be subject to challenge or review.",
+          "correct": false
+        },
+        {
+          "text": "The regulator should be accountable to the stakeholders through a system of checks and balances.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q48",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following CORRECTLY describes the computation of margin by Hong Kong Securities Clearing Company Limited (“HKSCC”)? 下列哪一項正確地描述香港中央結算有限公司（“中央結算公司”）計算按金的方式？",
+      "options": [
+        {
+          "text": "HKSCC may only compute margin at the end of each trading day.",
+          "correct": false
+        },
+        {
+          "text": "HKSCC’s computation of margin always excludes unsettled market contracts that are due for settlement.",
+          "correct": false
+        },
+        {
+          "text": "HKSCC may compute margin at any time on all unsettled market contracts.",
+          "correct": false
+        },
+        {
+          "text": "HKSCC has delegated the computation of margin to each Clearing Agency Participant who has an obligation to report to HKSCC prior to the next trading day.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q49",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following is NOT a power given to the Securities and Futures Commission under the Securities and Futures Ordinance? 下列哪一項不是《證券及期貨條例》賦予證券及期貨事務監察委員會的權力？",
+      "options": [
+        {
+          "text": "The power to wind up a listed company, by giving notice to the company, its shareholders and The Stock Exchange of Hong Kong Limited, provided it is in the public interest to do so.",
+          "correct": false
+        },
+        {
+          "text": "The power to prohibit a licensed corporation, by giving notice to the licensed corporation, from carrying out a specified activity.",
+          "correct": false
+        },
+        {
+          "text": "The power to apply to the Court of First Instance for various orders where the minority shareholders of a listed company are being unfairly prejudiced.",
+          "correct": false
+        },
+        {
+          "text": "The power to prohibit a licensed corporation, by giving notice to the licensed corporation, from dealing with property of a client.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q50",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "The standing authority of a client given to an intermediary for it to deal with his assets is about to expire. In which ONE of the following cases will the intermediary be in breach of the applicable regulations? 客戶向中介人發出處理其資產的常設授權的有效期即將屆滿，在下列哪一個情況下，該 中介人違反了適用的規例？",
+      "options": [
+        {
+          "text": "The intermediary gives one month’s prior written notice to the client that the standing authority will be automatically renewed on the same terms for an equivalent period if the client does not object to it.",
+          "correct": false
+        },
+        {
+          "text": "Upon expiry, the intermediary renews the standing authority for one month and notifies the client that it will continue to be renewed every month subject to the receipt of the client’s instructions.",
+          "correct": false
+        },
+        {
+          "text": "The intermediary refuses to act on the client’s verbal request to extend the standing authority and is only prepared to extend it upon the written request of the client.",
+          "correct": false
+        },
+        {
+          "text": "The intermediary allows the standing authority to expire.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q51",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "“Know your client” under the Code of Conduct for Persons Licensed by or Registered with the Securities and Futures Commission (“Code of Conduct”) is important because it: 在《證券及期貨事務監察委員會持牌人或註冊人操守準則》（“《操守準則》”）下，「認 識你的客戶」是非常重要的，因為它：",
+      "options": [
+        {
+          "text": "ensures that the intermediary complies with all aspects of the Code of Conduct.",
+          "correct": false
+        },
+        {
+          "text": "facilitates the intermediary to provide the best service to the client and helps minimise risks to the client and to the intermediary.",
+          "correct": false
+        },
+        {
+          "text": "brings into existence those legal contracts sanctioned by the Securities and Futures Commission which override the provisions at common law.",
+          "correct": false
+        },
+        {
+          "text": "prevents intermediaries from secretly engaging on behalf of other intermediaries in possible market misconduct activities.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q52",
+      "topic": "sec2-1",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Does a licensed corporate finance adviser (Type 6 regulated activity) need to be concerned about conflicts of interest? 持牌機構融資顧問（第 6類受規管活動）是否需要關注利益衝突？",
+      "options": [
+        {
+          "text": "No, provided that the adviser has an executed client mandate which waives the adviser's liability to any conflicts of interest.",
+          "correct": false
+        },
+        {
+          "text": "No, as only advice is being provided, it is up to the client to decide.",
+          "correct": false
+        },
+        {
+          "text": "Yes, the adviser should take all reasonable steps to avoid conflicts of interest.",
+          "correct": false
+        },
+        {
+          "text": "Yes, where conflicts of interest exist, the adviser must not disclose them.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q53",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following statements CORRECTLY reflects the requirements of the Corporate Finance Adviser Code of Conduct (“CFA Code”) as regards gifts? 下列哪一項陳述正確地反映《企業融資顧問操守準則》對饋贈的規定？",
+      "options": [
+        {
+          "text": "The CFA Code prohibits Corporate Finance Advisers (“CFAs”) from receiving any gifts from their clients or prospective clients.",
+          "correct": false
+        },
+        {
+          "text": "The CFA Code prohibits CFAs from offering any inducements in connection with client business.《企業融資顧問操守準則》禁止企業融資顧問提供與客戶業務有關的誘因。",
+          "correct": false
+        },
+        {
+          "text": "The CFA Code requires CFAs to have written policies on gifts.",
+          "correct": false
+        },
+        {
+          "text": "The CFA Code does not make any recommendations concerning gifts but states that CFAs may make their own decisions in this regard.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q54",
+      "topic": "sec2-2",
+      "chapter": "ch2",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following statements concerning the internal audit function of an intermediary is CORRECT? 下列哪一項有關中介人內部審計職能的陳述是正確的？",
+      "options": [
+        {
+          "text": "A key objective is to evaluate the effectiveness of the intermediary’s internal controls and accordingly, its internal audit function must be undertaken by internal staff, not external consultants.",
+          "correct": false
+        },
+        {
+          "text": "In order to permit the internal audit function sufficient freedom to pursue its objectives, its terms of reference should not be clearly defined as this will only serve to restrict its permitted scope of enquiry.",
+          "correct": false
+        },
+        {
+          "text": "Clearly defined terms of reference of the internal audit function should be drafted, setting out its scope, objectives, approach and reporting requirements.",
+          "correct": false
+        },
+        {
+          "text": "A key objective is to ensure the completion of audit work carried out by external auditors.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q55",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Merco is a licensed corporation holding a Type 1 licence (dealing in securities). Whenever it enters into a new client agreement with a client, it collects client identity information as required by the Code of Conduct for Persons Licensed by or Registered with the Securities and Futures Commission (“Code of Conduct”). Merco compiles and sells such information for a small fee to a regulated credit card company. Which ONE of the following statements is CORRECT? 白雲公司持有第1類牌照（證券交易）的持牌法團，該公司凡與客戶訂立新的客戶協議 時，也會收集根據《證券及期貨事務監察委員會持牌人或註冊人操守準則》（“《操守準 則》”）所規定的客戶身份資料。白雲公司把這些資料整理好，然後出售予一間受監管的 信用卡公司，並且收取一筆小額費用。下列哪一項陳述是正確的？",
+      "options": [
+        {
+          "text": "The Code of Conduct expressly requires licensed corporations to obtain detailed client information prior to opening an account and so Merco has the right to use the client identity information for other purposes it thinks appropriate.",
+          "correct": false
+        },
+        {
+          "text": "Merco is in breach of the Code of Conduct which expressly forbids the provision of client identity information to other corporations unless that corporations also hold Type 1 licences.",
+          "correct": false
+        },
+        {
+          "text": "Merco may be in breach of the Personal Data (Privacy) Ordinance (“PDPO”), particularly if the client has not been made aware of the use of the data collected by Merco.",
+          "correct": false
+        },
+        {
+          "text": "Provided that the fees received by Merco from the sale of the information are reasonable, Merco is in compliance with the PDPO which specifies that client identity information can be sold lawfully.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q56",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following statements is CORRECT as regards the position of a company listed on The Stock Exchange of Hong Kong Limited (“SEHK”) that breaches the Codes on Takeovers and Mergers and Share Buy-backs (“Codes”)? 在香港聯合交易所有限公司（“聯交所”）上市的公司違反了《公司收購、合併及股份回 購守則》（“兩份守則”），下列哪一項陳述正確地描述該公司的情況？",
+      "options": [
+        {
+          "text": "As compliance with the Codes is a voluntary matter, there are no particular consequences.",
+          "correct": false
+        },
+        {
+          "text": "As the Codes are administered by the Securities and Futures Commission (“SFC”), the listed company will only be subject to sanctions if it is also licensed by the SFC.",
+          "correct": false
+        },
+        {
+          "text": "As the Securities and Futures Ordinance gives statutory backing to the Codes, the company may have committed an offence.",
+          "correct": false
+        },
+        {
+          "text": "The company is in breach of the Rules Governing the Listing of Securities on the SEHK (“Listing Rules”) which state that any breach of the Codes will be a breach of the Listing Rules.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q57",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "medium",
+      "type": "multiple-choice",
+      "question": "Which ONE of the following entities acts as a clearing house for transactions in shares listed on The Stock Exchange of Hong Kong Limited? 下列哪一個實體為在香港聯合交易所有限公司上市的股份的交易擔當結算所的角色？",
+      "options": [
+        {
+          "text": "HKFE Clearing Corporation Limited.",
+          "correct": false
+        },
+        {
+          "text": "Hong Kong Exchanges and Clearing Limited.",
+          "correct": false
+        },
+        {
+          "text": "Hong Kong Securities Clearing Company Limited.",
+          "correct": false
+        },
+        {
+          "text": "The SEHK Options Clearing House Limited.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q58",
+      "topic": "sec1-1",
+      "chapter": "ch1",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "In some cases, an issuer will be required to appoint an independent financial adviser (“IFA”). Which ONE of the following statements regarding the need to submit a declaration of independence to The Stock Exchange of Hong Kong Limited by the IFA is CORRECT? 發行人在某些情況下規定要委任獨立財務顧問。就該等獨立財務顧問是否須要向香港聯 合交易所有限公司呈交獨立性聲明而言，以下哪一項陳述是正確的？",
+      "options": [
+        {
+          "text": "The IFA needs to submit the declaration of independence in all cases.",
+          "correct": false
+        },
+        {
+          "text": "Only where the requisite number of minority shareholders have challenged the independence of the IFA.",
+          "correct": false
+        },
+        {
+          "text": "Only where the Securities and Futures Commission requests the submission pursuant to the Securities and Futures Ordinance.",
+          "correct": false
+        },
+        {
+          "text": "In general, if the independence of an IFA has been determined and ascertained by the independent committee of the board of the issuer, the IFA does not need to submit the declaration of independence.",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q59",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "Where the Securities and Futures Commission (“SFC”) reasonably believes that a licensed corporation cannot comply with the specified capital requirements, which of the following options are available to the SFC? I Extend short-term financing to the corporation. II Suspend the corporation’s licence. III Only allow the corporation to continue to operate subject to conditions. IV Require the corporation to pay a fine of up to HK$ 1 million. 當證券及期貨事務監察委員會（“證監會”）合理地相信某持牌法團未能符合指明的資本 規定時，證監會可選擇下列哪些行動？ I 向該法團提供短期融資。 II 暫時吊銷該法團的牌照。 III 僅准許該法團在若干條件的規限下繼續經營。 IV 要求該法團支付最高為 1百萬港元的罰金。",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    },
+    {
+      "id": "pdf-q60",
+      "topic": "sec3-1",
+      "chapter": "ch3",
+      "difficulty": "hard",
+      "type": "multiple-choice",
+      "question": "A licensed securities dealer (Type 1 regulated activity) which receives and holds client securities in Hong Kong and are subject to the Securities and Futures (Client Securities) Rules, may deposit the securities with which of the following? I Another Type 1 licensed corporation. II An authorised financial institution. III An approved custodian. IV A trust company. 某持牌證券交易商（第 1類受規管活動）在香港收取及持有客戶證券，並受《證券及期 貨（客戶證券）規則》規限。它可以將該等證券存入下列哪些機構？ I 另一個第1類持牌法團。 II 認可財務機構。 III 核准保管人。 IV 信託公司。",
+      "options": [
+        {
+          "text": "I and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "II, III and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV I、II、III及IV",
+          "correct": false
+        }
+      ],
+      "explanation": "Refer to HKSI course materials for detailed explanation.",
+      "source": "HKSI Paper 1 Sample Practice Test - October 2023"
+    }
+  ]
+}
